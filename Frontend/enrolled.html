@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrolled Students</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: rgb(72, 177, 159);
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+            width: 70%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #595d5e;
+            color: white;
+        }
+    </style>
+    <script type="text/javascript" src="myScript.js"></script>
+</head>
+<body>
+    <h1>Available Courses</h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email ID</th>
+            <th>Course Name</th>
+        </tr>
+        <tbody align="center" id="studentTable"></tbody>
+    </table>
+    <script type="text/javascript">
+        window.onload = function() {
+            showStudents();
+        }
+    </script>
+</body>
+</html>

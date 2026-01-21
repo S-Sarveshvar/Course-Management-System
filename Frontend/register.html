@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <style>
+        body {
+            margin-top: 30vh;
+            text-align: center;
+            background-color: rgb(72, 177, 159);
+        }
+
+        form {
+            margin: auto;
+            padding: 20px;
+            width: 400px;
+            background-color: #fff;
+            border-radius: 8px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        label {
+            text-align: right;
+            padding-right: 10px;
+        }
+
+        input {
+            padding: 8px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 10px;
+            width: 100px;
+            padding: 10px;
+            background-color: #595d5e;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        button:hover {
+            background-color: #2f3031;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <form action="http://localhost:8080/courses/register" method="post">
+        <h1>Registration Form</h1>
+        <div class="form-row">
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div class="form-row">
+            <label for="emailId">Email Id: </label>
+            <input type="email" id="emailId" name="emailId">
+        </div>
+        <div class="form-row">
+            <label for="courseName">Course Name: </label>
+            <select id="courseName" name="courseName">
+                <option value="Java Essentials">Java Essentials</option>
+                <option value="Python for ML">Python for ML</option>
+                <option value="Spring Boot">Spring Boot</option>
+            </select>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
